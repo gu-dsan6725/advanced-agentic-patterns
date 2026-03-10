@@ -51,3 +51,8 @@ uv.lock
 # Output files (optional - uncomment if you want to ignore outputs)
 # part1_output.txt
 # part2_output.txt
+
+# Logs and scratch files
+debug.log
+*.log
+.scratchpad/
